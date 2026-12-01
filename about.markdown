@@ -4,15 +4,10 @@ title: About
 permalink: /about/
 ---
 
-This is my page mainly for academic affairs. Please feel free to shoot me an email for a resume.
+Hi, I’m Iori Oikawa, also known as PaperNeko. This site is a home for my academic work, teaching, and projects. Some of my earlier publications use the name Fengkai Wang.
 
-My past works include Network Security (DDoS Attacks and Countermeasures), Economics (Ecnomics of Extreme Poverty in East Asia), and Japanese Jodai Literature (Tanabata Tradition in Manyoshu).
+I’m interested in how we represent language and computation, how we can reason about those representations, and how we can make complex systems easier for people to understand. My past work also includes network security, economics, and Japanese literature. I welcome conversations across these fields; feel free to email me for a résumé or to discuss shared interests.
 
-Please feel free to discuss your questions in related fields.
+You can find my notes and posts in several languages at [paperneko.moe](https://paperneko.moe).
 
-You could find more about my notes and posts in multilanguages at [paperneko.moe](https://paperneko.moe).
-
-Meanwhile, I play woodwinds in Classical and Jazz. I'll upload my performances once I figured out a better way to organize my works.
-
-I also a hunter and diver, despite I point cameras other than scopes to all the wonders around in the woods/ocean.
-
+Outside research and teaching, I play woodwinds in classical and jazz settings. I also enjoy photography and diving, and exploring the woods and ocean with a camera.
