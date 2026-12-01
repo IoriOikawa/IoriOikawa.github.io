@@ -5,10 +5,9 @@ title: "Iori \"PaperNeko\" Oikawa"
 
 <figure style="float: right; max-width: 250px; margin: 0 0 1em 1.5em; text-align: center;">
   <img src="profile-photo.jpg" alt="Portrait of Iori Oikawa" class="profile-photo" width="250">
-  <figcaption><em>Ceci n’est pas Fengkai Wang.</em><br><small>After René Magritte’s <em>The Treachery of Images</em></small></figcaption>
-</figure>
+  <figcaption><em>Ceci n’est pas Fengkai Wang.</em><br><small>After René Magritte’s <em>The Treachery of Images</em></small></figcaption></figure>
 
-**Language and Computation** | **Formal Reasoning** | **Teaching** | **Retro Computing**
+**Language and Computation** · **Formal Reasoning** · **Teaching** · **Retro Computing**
 
 I’m Iori Oikawa, a researcher and educator interested in how people and computers represent, understand, and reason about language. My work spans natural language, programming languages, formal methods, and computer systems. I also enjoy teaching and finding ways to make complex ideas approachable.
 
